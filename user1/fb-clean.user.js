@@ -1,9 +1,9 @@
 // ==UserScript==
 // @name         Facebook Following-Only & No Reels (User 1)
-// @namespace    https://github.com/Mugzy18
-// @version      1.0
-// @updateURL    https://github.com/Mugzy18/fb-clean/main/user1/fb-clean.user.js
-// @downloadURL  https://github.com/Mugzy18/fb-clean/main/user1/fb-clean.user.js
+// @namespace    https://github.com
+// @version      1.1
+// @updateURL    https://raw.githubusercontent.com/Mugzy18/fb-clean/refs/heads/main/user1/fb-clean.user.js
+// @downloadURL  https://raw.githubusercontent.com/Mugzy18/fb-clean/refs/heads/main/user1/fb-clean.user.js
 // @match        *://*about:sanitized*
 // @run-at       document-start
 // ==/UserScript==
